@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rickshaw Parking Stand</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: #cfcfcf;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* PARKING STAND */
+    .parking-lot {
+      width: 90%;
+      height: 60vh;
+      background-color: #555;
+      border: 6px solid #222;
+
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      padding: 0 5%;
+      box-sizing: border-box;
+    }
+
+    /* PARKING SLOT */
+    .slot {
+      width: 30%;
+      height: 80%;
+      border: 3px dashed white;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* RICKSHAW */
+    .rickshaw {
+      width: 140px;
+    }
+
+    .rickshaw img {
+      width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="parking-lot">
+    <div class="slot">
+      <div class="rickshaw">
+        <img src="rickshaw.png" alt="Rickshaw">
+      </div>
+    </div>
+
+    <div class="slot">
+      <div class="rickshaw">
+        <img src="rickshaw.png" alt="Rickshaw">
+      </div>
+    </div>
+
+    <div class="slot">
+      <div class="rickshaw">
+        <img src="rickshaw.png" alt="Rickshaw">
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
